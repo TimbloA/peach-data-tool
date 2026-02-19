@@ -168,3 +168,27 @@ export interface AthleteTrends {
   athlete: GlobalAthlete;
   data_points: AthleteTrendPoint[];
 }
+
+export type Zone = "T1" | "T2" | "T3" | "T4" | "T5" | "T6";
+
+export interface CrewPreviewRow {
+  pos: number;
+  name: string;
+  abbr: string;
+  existing_weight?: string;
+}
+
+export interface ProcessFormFields {
+  password: string;
+  season: string;
+  shell: string;
+  zone: Zone;
+  piece: string;
+  pieceNumber: string;
+  coxUni: string;
+  rigInfo: string;
+  wind: string;
+  stream: string;
+  temperature: string;
+  weightsBySeat: Record<number, string>;
+}

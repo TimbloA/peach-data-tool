@@ -1,9 +1,10 @@
-import { Routes, Route, Link } from 'react-router-dom';
-import HomePage from './pages/HomePage';
-import UploadPage from './pages/UploadPage';
-import DashboardPage from './pages/DashboardPage';
-import AthletesPage from './pages/AthletesPage';
-import AthleteDetailPage from './pages/AthleteDetailPage';
+import { Routes, Route, Link } from "react-router-dom";
+import HomePage from "./pages/HomePage";
+import UploadPage from "./pages/UploadPage";
+import DashboardPage from "./pages/DashboardPage";
+import AthletesPage from "./pages/AthletesPage";
+import AthleteDetailPage from "./pages/AthleteDetailPage";
+import TelemetryProcessorPage from "./TelemetryProcessorPage";
 
 function App() {
   return (
@@ -12,12 +13,16 @@ function App() {
         <Link to="/" className="font-semibold text-gray-800">
           Peach Telemetry
         </Link>
+
         <div className="flex items-center gap-3">
           <Link to="/" className="text-gray-600 hover:text-gray-900">
             Sessions
           </Link>
           <Link to="/athletes" className="text-gray-600 hover:text-gray-900">
             Athletes
+          </Link>
+          <Link to="/telem-processor" className="text-gray-600 hover:text-gray-900">
+            Telemetry Processor
           </Link>
           <Link
             to="/upload"
@@ -35,6 +40,7 @@ function App() {
           <Route path="/dashboard/:sessionId" element={<DashboardPage />} />
           <Route path="/athletes" element={<AthletesPage />} />
           <Route path="/athletes/:athleteId" element={<AthleteDetailPage />} />
+          <Route path="/telem-processor" element={<TelemetryProcessorPage />} />
         </Routes>
       </main>
     </div>
